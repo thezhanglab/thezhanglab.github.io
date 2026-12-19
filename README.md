@@ -7,6 +7,6 @@
 ## Basic syntaxes: https://www.markdownguide.org/basic-syntax/
 
 `shade using` "`" that is not the "'"
-<p align="center"> p align="center"</p> You can also use div for the section 
+<p align="center"> "<"p align="center">" </p> You can also use div for the section 
 
 Note that after some coding,"\" wont' work in non-github environment ***strange!***
