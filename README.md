@@ -2,3 +2,6 @@
 ### Another online guide for [Github page with md/markdown](https://github.com/nicolas-van/easy-markdown-to-github-pages)  
 ### A useful html [guide and best practice](https://gist.github.com/ryansechrest/8693303)
 ### Useulf online [html code editor](https://bestonlinehtmleditor.com/)
+
+Markdown cheatsheet: https://www.markdownguide.org/cheat-sheet/  \
+Basic syntaxes: https://www.markdownguide.org/basic-syntax/
