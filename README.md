@@ -3,5 +3,10 @@
 ### A useful html [guide and best practice](https://gist.github.com/ryansechrest/8693303)
 ### Useulf online [html code editor](https://bestonlinehtmleditor.com/)
 
-Markdown cheatsheet: https://www.markdownguide.org/cheat-sheet/  \
-Basic syntaxes: https://www.markdownguide.org/basic-syntax/
+## Markdown cheatsheet: https://www.markdownguide.org/cheat-sheet/  
+## Basic syntaxes: https://www.markdownguide.org/basic-syntax/
+
+`shade using` "`" that is not the "'"
+<p align="center"> p align="center"</p> You can also use div for the section 
+
+Note that after some coding,"\" wont' work in non-github environment ***strange!***
